@@ -164,30 +164,87 @@ He guardado el documento final en la carpeta `DOCUMENTACION`, para incluirlo en 
 
 ---
 
-### Fase 3. Prototipos en Figma
+### Fase 3. Creación de los wireframes en Figma
+
+Una vez terminada la guía de estilo, he pasado a preparar los prototipos de las dos páginas solicitadas.
+
+Para ello he utilizado Figma, siguiendo lo explicado en la unidad de prototipado y wireframing.
+
+He creado un archivo llamado **SILJOQ - Prototipos**, donde he organizado los elementos de la homepage y del listado de productos. He utilizado una biblioteca de componentes tipo Sketchy Wireframes para preparar la estructura de las páginas.
+
+En esta fase no he aplicado todavía los colores corporativos, ya que el objetivo era comprobar la distribución y posición de los elementos.
+
+**Homepage**
+
+He colocado la cabecera, el logotipo, el buscador, el menú, el slider de novedades y el pie de página con el formulario de newsletter.
+
+**Listado de productos**
+
+He mantenido la cabecera y el pie de página, añadiendo una zona de filtros y las tarjetas de productos con imagen, nombre y botón de añadir al carrito.
+
+**Evidencias:**
+
+- [Wireframe de la homepage](DOCUMENTACION/capturas/wireframe_homepage.png)
+- [Wireframe del listado de productos](DOCUMENTACION/capturas/wireframe_productos.png)
+
+
+**Resultado:** he terminado los wireframes de las dos páginas y los he utilizado como base para continuar con el diseño visual.
+
+---
+
+### Fase 4. Aplicación de la guía de estilo en Figma
+
+Después de preparar los wireframes, he creado un segundo archivo de Figma llamado **SILJOQ - Diseño**.
+
+He mantenido la distribución de los elementos y he aplicado las decisiones que había establecido anteriormente en la guía de estilo.
+
+Para esta fase he utilizado los siguientes criterios:
+
+- **Logotipo:** versión original facilitada en el enunciado.
+- **Cian:** `#41CFFA`, para detalles y elementos destacados.
+- **Amarillo:** `#FFCE38`, para botones y promociones.
+- **Oscuro:** `#151C25`, para cabecera, pie y textos.
+- **Blanco:** `#FFFFFF`, para fondos y tarjetas.
+- **Gris claro:** `#F6F8FA`, para filtros y fondos secundarios.
+- **Playfair Display:** títulos principales y de sección.
+- **Montserrat:** menú, textos, botones y formularios.
+- **Lucide:** iconos lineales para navegación y acciones.
+
+He intentado mantener los mismos criterios en ambas páginas para que el resultado tenga una apariencia uniforme.
+
+**Evidencias:**
+
+- [Diseño de la homepage](DOCUMENTACION/capturas/diseno_homepage.png)
+- [Diseño del listado de productos](DOCUMENTACION/capturas/diseno_productos.png)
+- [Archivos del proyecto en Figma](DOCUMENTACION/capturas/proyecto%20figma.png)
+
+
+**Resultado:** diseños de las dos páginas preparados para utilizarlos como referencia durante la maquetación.
+
+---
+
+### Fase 5. Implementación HTML5
 
 **Estado: pendiente.**
 
-El siguiente paso será crear los wireframes de la homepage y del listado de productos, utilizando Figma y una biblioteca de componentes como Sketchy Wireframes.
+El siguiente paso será desarrollar las dos páginas utilizando HTML5, respetando los diseños realizados en Figma.
 
-Primero prepararé la estructura de las páginas sin aplicar todavía los estilos definitivos. Una vez terminados los wireframes, podré utilizarlos como base para el diseño visual.
-
-
-
-## 4. Estado de las fases
-
-- [x] Fase 1. Crear el repositorio y la estructura de carpetas.
-- [x] Fase 2. Preparar la identidad visual y la guía de estilo.
-- [ ] Fase 3. Crear los wireframes en Figma.
-- [ ] Fase 4. Preparar los diseños definitivos.
-- [ ] Fase 5. Desarrollar las páginas HTML.
-- [ ] Fase 6. Organizar los estilos SASS y configurar Gulp.
-- [ ] Fase 7. Comprobar la maqueta y preparar la entrega.
+Después organizaré los estilos con SASS y metodología BEM, siguiendo la estructura explicada en la Unidad 3, Tema 3.
 
 
 
-## 5. Estado del proyecto
 
-**Fase actual:** 2 terminada.
+## Estado del proyecto
 
-**Siguiente fase:** prototipos en Figma.
+- [x] Fase 1. Creación del repositorio y estructura de carpetas.
+- [x] Fase 2. Guía de estilo SILJOQ.
+- [x] Fase 3. Wireframes en Figma.
+- [x] Fase 4. Diseño visual en Figma.
+- [ ] Fase 5. Implementación HTML5.
+- [ ] Fase 6. Estilos SASS, metodología BEM y Gulp.
+- [ ] Fase 7. Comprobaciones y entrega.
+
+**Estado actual:** diseños terminados y documentados.
+
+**Siguiente fase:** maquetación de la homepage y del listado de productos.
+
