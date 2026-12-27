@@ -237,7 +237,24 @@ Por ahora he trabajado la estructura de la página. Los colores, las fuentes y l
 
 **Archivos utilizados:** `source/index.html` y `source/images/logo-siljoq.png`.
 
-**Estado:** estructura HTML de la homepage preparada. Pendiente completar el listado de productos y aplicar los estilos.
+#### 5.2. Estructura HTML del listado de productos
+
+Después de preparar la homepage, he creado el archivo `source/productos.html` para desarrollar la segunda página solicitada en el ejercicio.
+
+He aprovechado la misma estructura de cabecera, buscador, menú y footer, con la intención de mantener un diseño uniforme entre las dos páginas.
+
+La parte principal del catálogo está dividida en dos zonas: una para los filtros de categorías y precios y otra para mostrar las tarjetas de productos.
+
+He incluido seis productos de ejemplo. Cada tarjeta tiene un espacio para la imagen, un nombre, un precio y un botón para añadir al carrito.
+
+También he seguido utilizando la nomenclatura BEM para identificar los bloques y sus elementos, por ejemplo `catalog__grid`, `filters__option` y `product-card__title`.
+
+La estructura está preparada para aplicar posteriormente los estilos SASS y reproducir el diseño realizado en Figma.
+
+**Archivo realizado:** `source/productos.html`.
+
+**Estado:** estructura HTML de las dos páginas preparada. Pendiente aplicar los estilos y realizar las comprobaciones visuales finales.
+
 
 
 
@@ -248,11 +265,11 @@ Por ahora he trabajado la estructura de la página. Los colores, las fuentes y l
 - [x] Fase 2. Guía de estilo SILJOQ.
 - [x] Fase 3. Wireframes en Figma.
 - [x] Fase 4. Diseño visual en Figma.
-- [ ] Fase 5. Implementación HTML5.
+- [x] Fase 5. Implementación HTML5.
 - [ ] Fase 6. Estilos SASS, metodología BEM y Gulp.
 - [ ] Fase 7. Comprobaciones y entrega.
 
-**Estado actual:** diseños terminados y documentados.
+**Estado actual:** Implementación HTML5.
 
-**Siguiente fase:** maquetación de la homepage y del listado de productos.
+**Siguiente fase:** Estilos SASS, metodología BEM y Gulp.
 
