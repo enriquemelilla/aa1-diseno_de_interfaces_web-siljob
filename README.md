@@ -370,9 +370,14 @@ Con esta organización puedo seguir trabajando sobre los archivos de `source/` y
 - [x] Fase 6. Estilos SASS y metodología BEM.
 - [X] Fase 7. Imágenes y recursos gráficos (iconos de cabecera y primera imagen del carrusel incorporados; pendiente revisar el resto).
 - [X] Fase 8. Automatización con Gulp.
-- [ ] Fase 9. Comprobaciones finales y entrega.
+- [X] Fase 9. Comprobaciones finales y entrega.
 
-**Estado actual:** Automatización con Gulp.
+## Repositorio GitHub
 
-**Siguiente fase de trabajo:** Comprobaciones finales y entrega.
+El código fuente, los diseños y la documentación del proyecto están disponibles en GitHub.
+
+**[Acceder al repositorio SILJOQ](https://github.com/enriquemelilla/aa1-diseno_de_interfaces_web-siljob)**
+
+
+
 
