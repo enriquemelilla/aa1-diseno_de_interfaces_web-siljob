@@ -332,6 +332,34 @@ Finalmente he vuelto a compilar SASS y he actualizado los archivos de distribuci
 
 **Siguiente paso:** configurar Gulp para automatizar la compilación y copia de archivos.
 
+### Fase 8. Automatización de tareas con Gulp
+
+Después de preparar la maquetación y los recursos gráficos, he configurado Gulp para automatizar las tareas del proyecto, siguiendo la organización que aparece en la Unidad 3, Tema 3.
+
+He utilizado el archivo `gulpfile.js`, situado en la raíz del repositorio, para definir las tareas necesarias.
+
+**Tareas configuradas**
+
+- `estilos`: compila los archivos SASS y genera `dist/style.css`.
+- `html`: copia las dos páginas HTML a `dist/`.
+- `imagenes`: copia las imágenes y los iconos, conservando sus carpetas.
+- `javascript`: procesa el archivo JavaScript y genera `dist/main-min.js`.
+- `build`: ejecuta todas las tareas anteriores.
+- `watch`: detecta cambios en los archivos originales y ejecuta la tarea correspondiente.
+
+Para preparar la web completa he utilizado:
+
+`npx gulp build`
+
+También he configurado el modo de vigilancia:
+
+`npx gulp watch`
+
+Con esta organización puedo seguir trabajando sobre los archivos de `source/` y generar automáticamente la versión preparada para visualizar en `dist/`, sin tener que copiar cada archivo manualmente.
+
+**Resultado:** automatización del proyecto mediante Gulp.
+
+**Siguiente paso:** comprobar el resultado visual de ambas páginas, revisar las rutas de imágenes y preparar la entrega.
 ## Estado del proyecto
 
 - [x] Fase 1. Creación del repositorio y estructura de carpetas.
@@ -340,12 +368,11 @@ Finalmente he vuelto a compilar SASS y he actualizado los archivos de distribuci
 - [x] Fase 4. Diseño visual en Figma.
 - [x] Fase 5. Implementación HTML5.
 - [x] Fase 6. Estilos SASS y metodología BEM.
-- [ ] Fase 7. Imágenes y recursos gráficos (iconos de cabecera y primera imagen del carrusel incorporados; pendiente revisar el resto).
-- [ ] Fase 8. Automatización con Gulp.
+- [X] Fase 7. Imágenes y recursos gráficos (iconos de cabecera y primera imagen del carrusel incorporados; pendiente revisar el resto).
+- [X] Fase 8. Automatización con Gulp.
 - [ ] Fase 9. Comprobaciones finales y entrega.
 
-**Estado actual:** SASS compilado y páginas visualizables; recursos gráficos incorporados parcialmente.
+**Estado actual:** Automatización con Gulp.
 
-**Siguiente fase de trabajo:** configurar Gulp en un commit independiente, sin mezclarlo con el commit de imágenes.
-
+**Siguiente fase de trabajo:** Comprobaciones finales y entrega.
 
