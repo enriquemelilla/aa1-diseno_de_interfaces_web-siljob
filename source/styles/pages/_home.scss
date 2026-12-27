@@ -41,22 +41,26 @@
     font-size: 16px;
   }
 
+  
   &__image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
     min-height: 300px;
+    padding: 20px;
     background: v.$color-blanco;
-    border: 2px solid rgba(21,28,37,.18);
+    border: 2px solid rgba(21, 28, 37, 0.18);
     border-radius: v.$border-radius;
-
-    &:empty::after {
-      content: "Imagen de novedades";
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 300px;
-      color: #596674;
-      font-size: 15px;
-    }
+    overflow: hidden;
   }
+
+  &__product-image {
+    display: block;
+    width: 100%;
+    max-height: 300px;
+    object-fit: contain;
+  }
+
 
   &__arrow {
     display: flex;

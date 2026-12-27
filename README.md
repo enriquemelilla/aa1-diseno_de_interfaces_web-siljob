@@ -21,7 +21,7 @@ No es necesario programar el funcionamiento del carrito, buscador o filtros, ya 
 - **Git y GitHub:** control de versiones y copia del proyecto.
 - **Node.js y npm:** gestión de dependencias y herramientas de desarrollo.
 - **SASS/SCSS:** organización y creación de estilos.
-- **Gulp:** automatización de tareas, como la compilación de SASS a CSS.
+- **Gulp (pendiente de configurar):** automatización de la compilación de SASS y la preparación de `dist/`.
 - **Figma:** creación de wireframes y diseños.
 - **Navegador web:** comprobación de las páginas.
 
@@ -223,6 +223,8 @@ He intentado mantener los mismos criterios en ambas páginas para que el resulta
 
 ---
 
+### Fase 5. Implementación de la estructura HTML5
+
 #### 5.1. Estructura HTML de la homepage
 
 He comenzado la maquetación preparando el archivo `source/index.html`.
@@ -310,7 +312,25 @@ Al principio la página aparecía sin formato porque la ruta del CSS no coincid�
 
 **Pendiente:** configurar Gulp para automatizar la compilación, la copia de archivos y la vigilancia de cambios.
 
+### Fase 7. Incorporación de imágenes y recursos gráficos
 
+Después de completar la maquetación con SASS, he comenzado a incorporar las imágenes y los iconos para acercar la página al diseño realizado en Figma.
+
+He organizado los recursos gráficos dentro de `source/images/`, con una subcarpeta `icons/` para los iconos de la cabecera. Los recursos se copian también a `dist/images/` para visualizar la página.
+
+He sustituido los enlaces de texto de la cabecera por los iconos `cuenta.png` y `carrto.png`, ajustando su tamaño y alineación mediante el archivo `_header.scss`.
+
+También he incorporado la imagen del primer producto en el carrusel de novedades de la homepage. Para ello, he modificado el HTML y los estilos de `_home.scss`, eliminando el texto provisional que aparecía en el espacio reservado para la imagen.
+
+He mantenido la estructura original del proyecto: los archivos fuente permanecen en `source/` y las versiones preparadas para visualizar la web se encuentran en `dist/`.
+
+Finalmente he vuelto a compilar SASS y he actualizado los archivos de distribución para comprobar el resultado en el navegador.
+
+**Comprobaciones realizadas:** visualización de los iconos de cuenta y carrito, imagen del producto destacado y aplicación de los estilos.
+
+**Pendiente de esta fase:** revisar las demás imágenes del catálogo y comprobar que coincidan con el diseño de Figma.
+
+**Siguiente paso:** configurar Gulp para automatizar la compilación y copia de archivos.
 
 ## Estado del proyecto
 
@@ -319,10 +339,13 @@ Al principio la página aparecía sin formato porque la ruta del CSS no coincid�
 - [x] Fase 3. Wireframes en Figma.
 - [x] Fase 4. Diseño visual en Figma.
 - [x] Fase 5. Implementación HTML5.
-- [ ] Fase 6. Estilos SASS, metodología BEM y Gulp.
-- [ ] Fase 7. Comprobaciones y entrega.
+- [x] Fase 6. Estilos SASS y metodología BEM.
+- [ ] Fase 7. Imágenes y recursos gráficos (iconos de cabecera y primera imagen del carrusel incorporados; pendiente revisar el resto).
+- [ ] Fase 8. Automatización con Gulp.
+- [ ] Fase 9. Comprobaciones finales y entrega.
 
-**Estado actual:** Implementación HTML5.
+**Estado actual:** SASS compilado y páginas visualizables; recursos gráficos incorporados parcialmente.
 
-**Siguiente fase:** Estilos SASS, metodología BEM y Gulp.
+**Siguiente fase de trabajo:** configurar Gulp en un commit independiente, sin mezclarlo con el commit de imágenes.
+
 

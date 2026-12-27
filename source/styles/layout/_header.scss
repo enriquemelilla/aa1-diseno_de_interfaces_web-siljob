@@ -40,17 +40,42 @@
     gap: 20px;
   }
 
-  &__action {
-    color: v.$color-blanco;
-    font-size: 14px;
-    text-decoration: none;
-    white-space: nowrap;
-
-    &:hover,
-    &:focus-visible {
-      color: v.$color-amarillo;
-    }
+  &__icon {
+  display: block;
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
   }
+
+  
+&__icon {
+  display: block;
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+&__action {
+  color: v.$color-blanco;
+  font-size: 14px;
+  text-decoration: none;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 40px;
+  min-height: 40px;
+
+  &:hover {
+    opacity: 0.75;
+  }
+
+  &:focus-visible {
+    outline: 2px solid v.$color-amarillo;
+    outline-offset: 3px;
+  }
+}
+
 
   @include m.tablet {
     &__container {
