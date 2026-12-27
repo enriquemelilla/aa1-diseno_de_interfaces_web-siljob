@@ -1,0 +1,42 @@
+
+@use "../base/variables" as v;
+@use "../base/mixins" as m;
+
+.button {
+  @include m.button-style(
+    v.$color-amarillo,
+    v.$color-oscuro
+  );
+
+  min-height: 44px;
+  max-width: 100%;
+  text-align: center;
+  transition: background-color .2s, transform .2s;
+
+  &:hover {
+    transform: translateY(-2px);
+  }
+
+  &:focus-visible {
+    outline: 3px solid v.$color-cian;
+    outline-offset: 3px;
+  }
+
+  &--primary {
+    background-color: v.$color-amarillo;
+    color: v.$color-oscuro;
+
+    &:hover {
+      background-color: #efb900;
+    }
+  }
+
+  &--secondary {
+    background-color: v.$color-oscuro;
+    color: v.$color-blanco;
+
+    &:hover {
+      background-color: #303d4a;
+    }
+  }
+}

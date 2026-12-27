@@ -255,7 +255,60 @@ La estructura está preparada para aplicar posteriormente los estilos SASS y rep
 
 **Estado:** estructura HTML de las dos páginas preparada. Pendiente aplicar los estilos y realizar las comprobaciones visuales finales.
 
+### Fase 6. Maquetación con SASS y metodología BEM
 
+Una vez terminada la estructura HTML de las dos páginas, he comenzado a aplicar los estilos utilizando SASS.
+
+He seguido la organización de ficheros que se explica en la Unidad 3, Tema 3, separando los estilos por bloques para facilitar su mantenimiento.
+
+**Organización de los archivos**
+
+He dividido los archivos SCSS en las siguientes carpetas:
+
+- `base/`: variables, mixins y estilos generales.
+- `components/`: botones, formularios, navegación y tarjetas de productos.
+- `layout/`: cabecera, footer, cuadrículas y adaptación a distintos tamaños de pantalla.
+- `pages/`: estilos específicos de la homepage y del catálogo.
+
+El archivo `main.scss` reúne los módulos mediante `@use`.
+
+**Aplicación de la guía de estilo**
+
+He utilizado los colores establecidos anteriormente: cian `#41CFFA`, amarillo `#FFCE38`, oscuro `#151C25`, blanco `#FFFFFF` y gris claro `#F6F8FA`.
+
+También he incorporado las tipografías de Google Fonts: Playfair Display para los títulos y Montserrat para los textos y botones.
+
+**Metodología BEM**
+
+Para organizar las clases CSS he seguido la nomenclatura BEM, diferenciando bloques, elementos y modificadores.
+
+Algunos ejemplos utilizados son:
+
+- `.header` y `.header__logo`
+- `.nav` y `.nav__link--active`
+- `.product-card` y `.product-card__title`
+- `.button` y `.button--primary`
+- `.catalog` y `.catalog__grid`
+
+De esta forma puedo reutilizar estilos en las dos páginas sin escribir el mismo código varias veces.
+
+**Compilación de SASS**
+
+He utilizado Sass desde la terminal de Visual Studio Code para generar el archivo CSS final:
+
+`npx sass source/styles/main.scss dist/style.css`
+
+He mantenido los archivos originales en `source/` y los archivos preparados para visualizar la web en `dist/`, siguiendo la estructura del tema.
+
+**Comprobaciones realizadas**
+
+Después de compilar los estilos he abierto la homepage en el navegador.
+
+Al principio la página aparecía sin formato porque la ruta del CSS no coincidía con la ubicación del archivo generado. He corregido la referencia a `style.css` y comprobado que los estilos se aplican correctamente.
+
+**Resultado:** maquetación con SASS compilada y visualización de la homepage comprobada.
+
+**Pendiente:** configurar Gulp para automatizar la compilación, la copia de archivos y la vigilancia de cambios.
 
 
 

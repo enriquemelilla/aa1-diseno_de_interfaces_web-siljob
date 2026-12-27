@@ -1,0 +1,47 @@
+
+@use "../base/variables" as v;
+@use "../base/mixins" as m;
+
+.nav {
+  background: v.$color-oscuro;
+  border-top: 1px solid rgba(255,255,255,.15);
+
+  &__list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px 32px;
+    padding: 12px 16px;
+  }
+
+  &__link {
+    display: inline-block;
+    padding: 8px 4px;
+    color: v.$color-blanco;
+    font-family: v.$font-textos;
+    font-size: v.$font-size-menu;
+    font-weight: v.$font-weight-medium;
+    text-decoration: none;
+    border-bottom: 3px solid transparent;
+
+    &:hover,
+    &:focus-visible {
+      color: v.$color-amarillo;
+    }
+
+    &--active {
+      color: v.$color-amarillo;
+      border-bottom-color: v.$color-amarillo;
+    }
+  }
+
+  @include m.mobile {
+    &__list {
+      gap: 4px 16px;
+    }
+
+    &__link {
+      font-size: 14px;
+    }
+  }
+}

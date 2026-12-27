@@ -1,0 +1,86 @@
+
+@use "../base/variables" as v;
+@use "../base/mixins" as m;
+
+.search {
+  display: flex;
+  align-items: stretch;
+  width: 100%;
+  background: v.$color-blanco;
+  border: 1px solid #d5dce2;
+  border-radius: v.$border-radius;
+  overflow: hidden;
+
+  &:focus-within {
+    outline: 2px solid v.$color-cian;
+  }
+
+  &__input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px 16px;
+    color: v.$color-oscuro;
+    background: transparent;
+    border: 0;
+    outline: none;
+    font-size: 16px;
+  }
+
+  &__button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    background: v.$color-amarillo;
+    color: v.$color-oscuro;
+    border: 0;
+    font-size: 24px;
+  }
+}
+
+.newsletter {
+  text-align: center;
+  padding: 40px 0;
+
+  &__title {
+    margin-bottom: 12px;
+    font-size: v.$font-size-h2;
+  }
+
+  &__description {
+    margin-bottom: 24px;
+  }
+
+  &__form {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    max-width: 650px;
+    margin-inline: auto;
+  }
+
+  &__input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px 16px;
+    background: v.$color-blanco;
+    color: v.$color-oscuro;
+    border: 1px solid #d5dce2;
+    border-radius: v.$border-radius;
+
+    &:focus-visible {
+      outline: 3px solid v.$color-cian;
+    }
+  }
+
+  @include m.mobile {
+    &__form {
+      flex-direction: column;
+    }
+
+    &__input,
+    .button {
+      width: 100%;
+    }
+  }
+}

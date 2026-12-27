@@ -1,0 +1,168 @@
+
+@use "../base/variables" as v;
+@use "../base/mixins" as m;
+
+.hero {
+  padding: 48px 0;
+  background: v.$color-cian;
+
+  &__container {
+    @include m.container;
+
+    display: grid;
+    grid-template-columns: 44px 1fr 1fr 44px;
+    align-items: center;
+    gap: 24px;
+    min-height: 360px;
+  }
+
+  &__content {
+    padding: 24px 0;
+  }
+
+  &__eyebrow {
+    display: block;
+    margin-bottom: 12px;
+    font-size: 14px;
+    font-weight: v.$font-weight-semibold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+
+  &__title {
+    margin-bottom: 20px;
+    font-size: v.$font-size-h1;
+    font-weight: v.$font-weight-normal;
+    color: v.$color-oscuro;
+  }
+
+  &__description {
+    margin-bottom: 24px;
+    font-size: 16px;
+  }
+
+  &__image {
+    min-height: 300px;
+    background: v.$color-blanco;
+    border: 2px solid rgba(21,28,37,.18);
+    border-radius: v.$border-radius;
+
+    &:empty::after {
+      content: "Imagen de novedades";
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 300px;
+      color: #596674;
+      font-size: 15px;
+    }
+  }
+
+  &__arrow {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 44px;
+    height: 44px;
+    background: v.$color-blanco;
+    color: v.$color-oscuro;
+    border: 0;
+    border-radius: 50%;
+    font-size: 24px;
+  }
+
+  &__indicators {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    padding-top: 24px;
+  }
+
+  &__dot {
+    width: 10px;
+    height: 10px;
+    border: 1px solid v.$color-oscuro;
+    border-radius: 50%;
+
+    &--active {
+      background: v.$color-oscuro;
+    }
+  }
+
+  @include m.tablet {
+    &__container {
+      grid-template-columns: 40px 1fr 40px;
+    }
+
+    &__content {
+      grid-column: 2;
+    }
+
+    &__image {
+      grid-column: 2;
+      grid-row: 2;
+    }
+
+    &__arrow:last-child {
+      grid-column: 3;
+      grid-row: 1;
+    }
+  }
+
+  @include m.mobile {
+    padding: 24px 0;
+
+    &__container {
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    &__content {
+      grid-column: 1 / -1;
+      grid-row: 1;
+      padding: 0;
+    }
+
+    &__image {
+      grid-column: 1 / -1;
+      grid-row: 2;
+      min-height: 190px;
+
+      &:empty::after {
+        min-height: 190px;
+      }
+    }
+
+    &__arrow {
+      grid-row: 3;
+      justify-self: center;
+    }
+
+    &__arrow:first-child {
+      grid-column: 1;
+    }
+
+    &__arrow:last-child {
+      grid-column: 2;
+    }
+  }
+}
+
+.featured {
+  padding: 64px 0;
+
+  &__title {
+    margin-bottom: 32px;
+    text-align: center;
+  }
+
+  &__footer {
+    display: flex;
+    justify-content: center;
+    margin-top: 32px;
+  }
+
+  @include m.mobile {
+    padding: 40px 0;
+  }
+}

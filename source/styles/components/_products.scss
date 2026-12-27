@@ -1,0 +1,63 @@
+
+@use "../base/variables" as v;
+@use "../base/mixins" as m;
+
+.product-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 16px;
+  background: v.$color-blanco;
+  border: 1px solid #e1e6eb;
+  border-radius: v.$border-radius;
+  transition: box-shadow .2s, transform .2s;
+
+  &:hover {
+    box-shadow: 0 8px 24px rgba(21,28,37,.10);
+    transform: translateY(-3px);
+  }
+
+  &__image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    margin-bottom: 16px;
+    background: v.$color-gris-claro;
+    border-radius: v.$border-radius;
+    overflow: hidden;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    &:empty::after {
+      content: "Imagen del producto";
+      padding: 12px;
+      color: #596674;
+      font-size: 13px;
+      text-align: center;
+    }
+  }
+
+  &__title {
+    margin-bottom: 8px;
+    font-family: v.$font-textos;
+    font-size: 18px;
+    font-weight: v.$font-weight-semibold;
+  }
+
+  &__price {
+    margin-bottom: 20px;
+    color: v.$color-oscuro;
+    font-weight: v.$font-weight-semibold;
+  }
+
+  .button {
+    width: 100%;
+    margin-top: auto;
+  }
+}

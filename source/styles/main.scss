@@ -1,0 +1,32 @@
+
+
+/*
+ * SILJOQ
+ * Diseño de Interfaces Web - 2.º DAW
+ * Archivo principal de estilos SASS
+ */
+
+/* Estilos base */
+@use "base/reset";
+
+/* Componentes reutilizables */
+@use "components/buttons";
+@use "components/forms";
+@use "components/nav";
+@use "components/products";
+
+/* Estructura general */
+@use "layout/header";
+@use "layout/footer";
+@use "layout/grid";
+@use "layout/responsive";
+
+/* Estilos de cada página */
+@use "pages/home";
+@use "pages/catalog";
+
+/* Tipografías seleccionadas en Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Playfair+Display:wght@400&display=swap");
+
+
+

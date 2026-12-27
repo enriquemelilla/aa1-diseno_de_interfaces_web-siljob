@@ -1,0 +1,81 @@
+
+@use "../base/variables" as v;
+@use "../base/mixins" as m;
+
+.header {
+  background: v.$color-oscuro;
+  color: v.$color-blanco;
+
+  &__container {
+    @include m.container;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+    padding-block: 20px;
+  }
+
+  &__brand {
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+  }
+
+  &__logo {
+    display: block;
+    width: 165px;
+    height: auto;
+    object-fit: contain;
+  }
+
+  &__search {
+    flex: 1;
+    max-width: 520px;
+  }
+
+  &__actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+
+  &__action {
+    color: v.$color-blanco;
+    font-size: 14px;
+    text-decoration: none;
+    white-space: nowrap;
+
+    &:hover,
+    &:focus-visible {
+      color: v.$color-amarillo;
+    }
+  }
+
+  @include m.tablet {
+    &__container {
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    &__search {
+      order: 3;
+      flex-basis: 100%;
+      max-width: none;
+    }
+  }
+
+  @include m.mobile {
+    &__logo {
+      width: 130px;
+    }
+
+    &__actions {
+      gap: 12px;
+    }
+
+    &__action {
+      font-size: 12px;
+    }
+  }
+}

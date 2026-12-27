@@ -1,0 +1,127 @@
+
+@use "../base/variables" as v;
+@use "../base/mixins" as m;
+
+.catalog {
+  padding: 48px 0 64px;
+
+  &__header {
+    margin-bottom: 32px;
+  }
+
+  &__title {
+    margin-bottom: 12px;
+    font-size: v.$font-size-h1;
+  }
+
+  &__description {
+    color: #475569;
+  }
+
+  &__layout {
+    display: grid;
+    grid-template-columns: 260px minmax(0, 1fr);
+    gap: 32px;
+    align-items: start;
+  }
+
+  &__products {
+    min-width: 0;
+  }
+
+  &__toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 24px;
+  }
+
+  &__count {
+    margin: 0;
+    color: #475569;
+    font-size: 14px;
+  }
+
+  &__sort {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 14px;
+  }
+
+  &__select {
+    padding: 8px 12px;
+    border: 1px solid #d5dce2;
+    border-radius: v.$border-radius;
+    background: v.$color-blanco;
+    color: v.$color-oscuro;
+  }
+
+  @include m.tablet {
+    &__layout {
+      grid-template-columns: 220px minmax(0, 1fr);
+      gap: 20px;
+    }
+  }
+
+  @include m.mobile {
+    padding: 32px 0;
+
+    &__layout {
+      grid-template-columns: 1fr;
+    }
+
+    &__toolbar {
+      align-items: flex-start;
+    }
+  }
+}
+
+.filters {
+  padding: 24px;
+  background: v.$color-gris-claro;
+  border-radius: v.$border-radius;
+
+  &__title {
+    margin-bottom: 24px;
+    font-size: 26px;
+  }
+
+  &__group {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    min-width: 0;
+    margin: 0 0 24px;
+    padding: 0 0 20px;
+    border: 0;
+    border-bottom: 1px solid #d5dce2;
+  }
+
+  &__subtitle {
+    margin-bottom: 12px;
+    padding: 0;
+    font-weight: v.$font-weight-semibold;
+    font-size: 16px;
+  }
+
+  &__option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    font-size: 14px;
+  }
+
+  &__range {
+    width: 100%;
+    accent-color: v.$color-oscuro;
+  }
+
+  .button {
+    width: 100%;
+  }
+}

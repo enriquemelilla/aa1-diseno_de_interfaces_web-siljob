@@ -1,0 +1,43 @@
+
+/* SILJOQ - Variables generales */
+
+/* Colores definidos en la guía de estilo */
+$color-cian: #41cffa;
+$color-amarillo: #ffce38;
+$color-oscuro: #151c25;
+$color-blanco: #ffffff;
+$color-gris-claro: #f6f8fa;
+
+/* Fuentes seleccionadas en Google Fonts */
+$font-titulos: "Playfair Display", Georgia, serif;
+$font-textos: "Montserrat", Arial, sans-serif;
+
+/* Tamaños de tipografía */
+$font-size-h1: 48px;
+$font-size-h2: 32px;
+$font-size-menu: 16px;
+$font-size-texto: 16px;
+$font-size-secundario: 14px;
+$font-size-boton: 15px;
+
+/* Pesos de fuente */
+$font-weight-normal: 400;
+$font-weight-medium: 500;
+$font-weight-semibold: 600;
+
+/* Distribución y espacios */
+$container-width: 1200px;
+
+$spacing-xs: 4px;
+$spacing-sm: 8px;
+$spacing-md: 16px;
+$spacing-lg: 24px;
+$spacing-xl: 32px;
+$spacing-xxl: 48px;
+
+/* Bordes */
+$border-radius: 6px;
+
+/* Adaptación a pantallas pequeñas */
+$breakpoint-tablet: 992px;
+$breakpoint-mobile: 768px;

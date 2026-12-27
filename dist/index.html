@@ -1,0 +1,260 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+        content="SILJOQ, tienda online de productos y novedades.">
+  <title>SILJOQ | Inicio</title>
+
+  <!-- La hoja CSS se generará en la fase de SASS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- CABECERA -->
+  <header class="header">
+    <div class="header__container">
+
+      <a class="header__brand" href="index.html"
+         aria-label="SILJOQ - Inicio">
+        <img class="header__logo"
+             src="images/logo-siljoq.png"
+             alt="Logotipo de SILJOQ">
+      </a>
+
+      <form class="header__search search"
+            role="search">
+        <label class="visually-hidden" for="search">
+          Buscar productos
+        </label>
+        <input class="search__input"
+               type="search"
+               id="search"
+               placeholder="Buscar productos...">
+        <button class="search__button" type="button"
+                aria-label="Buscar">
+          &#9906;
+        </button>
+      </form>
+
+      <div class="header__actions">
+        <a class="header__action" href="#newsletter">
+          Mi cuenta
+        </a>
+        <a class="header__action" href="productos.html">
+          Carrito
+        </a>
+      </div>
+
+    </div>
+
+    <!-- MENÚ -->
+    <nav class="nav" aria-label="Navegación principal">
+      <ul class="nav__list">
+        <li class="nav__item">
+          <a class="nav__link nav__link--active"
+             href="index.html" aria-current="page">Inicio</a>
+        </li>
+        <li class="nav__item">
+          <a class="nav__link"
+             href="productos.html">Productos</a>
+        </li>
+        <li class="nav__item">
+          <a class="nav__link"
+             href="#novedades">Novedades</a>
+        </li>
+        <li class="nav__item">
+          <a class="nav__link"
+             href="#contacto">Contacto</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main class="main">
+
+    <!-- SLIDER DE NOVEDADES -->
+    <section class="hero" id="novedades"
+             aria-labelledby="hero-title">
+      <div class="hero__container">
+
+        <button class="hero__arrow" type="button"
+                aria-label="Anterior novedad">
+          &#10094;
+        </button>
+
+        <div class="hero__content">
+          <span class="hero__eyebrow">
+            Últimas novedades
+          </span>
+
+          <h1 class="hero__title" id="hero-title">
+            Descubre la nueva colección
+          </h1>
+
+          <p class="hero__description">
+            Explora los productos destacados de SILJOQ.
+          </p>
+
+          <a class="button button--primary"
+             href="productos.html">
+            Ver productos
+          </a>
+        </div>
+
+        <div class="hero__image"
+             role="img"
+             aria-label="Espacio para la imagen de novedades">
+        </div>
+
+        <button class="hero__arrow" type="button"
+                aria-label="Siguiente novedad">
+          &#10095;
+        </button>
+
+      </div>
+
+      <div class="hero__indicators" aria-hidden="true">
+        <span class="hero__dot hero__dot--active"></span>
+        <span class="hero__dot"></span>
+        <span class="hero__dot"></span>
+      </div>
+    </section>
+
+    <!-- PRODUCTOS DESTACADOS -->
+    <section class="featured"
+             aria-labelledby="featured-title">
+
+      <div class="container">
+        <h2 class="featured__title" id="featured-title">
+          Productos destacados
+        </h2>
+
+        <div class="featured__grid">
+
+          <article class="product-card">
+            <div class="product-card__image"
+                 role="img"
+                 aria-label="Imagen de producto 1"></div>
+
+            <h3 class="product-card__title">
+              Producto 1
+            </h3>
+
+            <p class="product-card__price">19,90 €</p>
+
+            <button class="button button--primary"
+                    type="button">
+              Añadir al carrito
+            </button>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__image"
+                 role="img"
+                 aria-label="Imagen de producto 2"></div>
+
+            <h3 class="product-card__title">
+              Producto 2
+            </h3>
+
+            <p class="product-card__price">24,90 €</p>
+
+            <button class="button button--primary"
+                    type="button">
+              Añadir al carrito
+            </button>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__image"
+                 role="img"
+                 aria-label="Imagen de producto 3"></div>
+
+            <h3 class="product-card__title">
+              Producto 3
+            </h3>
+
+            <p class="product-card__price">29,90 €</p>
+
+            <button class="button button--primary"
+                    type="button">
+              Añadir al carrito
+            </button>
+          </article>
+
+        </div>
+
+        <div class="featured__footer">
+          <a class="button button--secondary"
+             href="productos.html">
+            Ver todo el catálogo
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="footer" id="contacto">
+
+    <div class="footer__container">
+
+      <!-- NEWSLETTER -->
+      <section class="newsletter" id="newsletter"
+               aria-labelledby="newsletter-title">
+
+        <h2 class="newsletter__title"
+            id="newsletter-title">
+          Suscríbete a nuestra newsletter
+        </h2>
+
+        <p class="newsletter__description">
+          Recibe información sobre nuestras novedades.
+        </p>
+
+        <form class="newsletter__form">
+          <label for="newsletter-email"
+                 class="visually-hidden">
+            Correo electrónico
+          </label>
+
+          <input class="newsletter__input"
+                 id="newsletter-email"
+                 type="email"
+                 placeholder="Tu correo electrónico">
+
+          <button class="button button--primary"
+                  type="button">
+            Suscribirme
+          </button>
+        </form>
+      </section>
+
+      <div class="footer__bottom">
+        <p class="footer__copyright">
+          © SILJOQ
+        </p>
+
+        <nav class="footer__nav"
+             aria-label="Enlaces del pie de página">
+          <a class="footer__link" href="index.html">
+            Inicio
+          </a>
+          <a class="footer__link" href="productos.html">
+            Productos
+          </a>
+          <a class="footer__link" href="#contacto">
+            Contacto
+          </a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
