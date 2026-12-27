@@ -223,13 +223,21 @@ He intentado mantener los mismos criterios en ambas páginas para que el resulta
 
 ---
 
-### Fase 5. Implementación HTML5
+#### 5.1. Estructura HTML de la homepage
 
-**Estado: pendiente.**
+He comenzado la maquetación preparando el archivo `source/index.html`.
 
-El siguiente paso será desarrollar las dos páginas utilizando HTML5, respetando los diseños realizados en Figma.
+Primero he creado la estructura HTML5, separando las partes principales de la página mediante las etiquetas `header`, `nav`, `main`, `section` y `footer`.
 
-Después organizaré los estilos con SASS y metodología BEM, siguiendo la estructura explicada en la Unidad 3, Tema 3.
+He incluido la cabecera con el logotipo, el buscador y el menú de navegación. Después he preparado la zona de novedades, los productos destacados y el pie de página con el formulario de suscripción.
+
+También he empezado a utilizar la nomenclatura BEM para las clases CSS, de manera que después pueda organizar los estilos SASS con más facilidad.
+
+Por ahora he trabajado la estructura de la página. Los colores, las fuentes y la distribución definitiva se aplicarán al preparar los estilos en la siguiente fase.
+
+**Archivos utilizados:** `source/index.html` y `source/images/logo-siljoq.png`.
+
+**Estado:** estructura HTML de la homepage preparada. Pendiente completar el listado de productos y aplicar los estilos.
 
 
 
